@@ -12,6 +12,8 @@ Looking for a product, founder's office or AI internship for June and July 2027.
 
 **[PrepPilot](https://preppilot-rosy.vercel.app)** is interview prep that argues back. Give it a job and your resume, and it finds your weakest claim before the interviewer does. [Code](https://github.com/AshmitThakur/preppilot)
 
+**[Fight Me](https://fight-me-seven.vercel.app)** lets you out-argue a duck, then shows how many people agree with you. [Code](https://github.com/AshmitThakur/fight-me)
+
 **[DebLiga](https://debliga.ladcnitj.workers.dev)** ran a real debate league from the player auction to the final, with 8 teams and 40 speakers. [Code](https://github.com/AshmitThakur/DebLiga-)
 
 **[MarketLens](https://market-lens-livid-rho.vercel.app)** helps a retailer choose which city to expand to next. Python does the maths and AI explains it. [Code](https://github.com/AshmitThakur/MarketLens)
