@@ -10,7 +10,7 @@ Looking for a product, founder's office or AI internship for June and July 2027.
 
 ## Projects
 
-**[PrepPilot](https://preppilot-rosy.vercel.app)** is interview prep that argues back. Give it a job and your resume, and it finds your weakest claim before the interviewer does.
+**[PrepPilot](https://preppilot-rosy.vercel.app)** is interview prep that argues back. Give it a job and your resume, and it finds your weakest claim before the interviewer does. [Code](https://github.com/AshmitThakur/preppilot)
 
 **[DebLiga](https://debliga.ladcnitj.workers.dev)** ran a real debate league from the player auction to the final, with 8 teams and 40 speakers. [Code](https://github.com/AshmitThakur/DebLiga-)
 
