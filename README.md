@@ -1,6 +1,6 @@
 # Ashmit Thakur
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/ashmit-thakur-9481b3325/) [![Email](https://img.shields.io/badge/Email-ashmitthakur001%40gmail.com-1F6F5C)](mailto:ashmitthakur001@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/ashmit-thakur-9481b3325/) [![Portfolio](https://img.shields.io/badge/Portfolio-ashmitthakur.github.io-2456D6)](https://ashmitthakur.github.io) [![Email](https://img.shields.io/badge/Email-ashmitthakur001%40gmail.com-1F6F5C)](mailto:ashmitthakur001@gmail.com)
 
 I'm a third-year Information Technology student at NIT Jalandhar, interested in product, strategy and AI.
 
