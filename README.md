@@ -17,7 +17,3 @@ Looking for a product, founder's office or AI internship for June and July 2027.
 **[MarketLens](https://market-lens-livid-rho.vercel.app)** helps a retailer choose which city to expand to next. Python does the maths and AI explains it. [Code](https://github.com/AshmitThakur/MarketLens)
 
 **[FinSight AI](https://finsight-ai-lac.vercel.app)** tracks your money from plain sentences like "spent 450 on swiggy".
-
-## How I work
-
-I build with AI, and I check what it gives me. PrepPilot once scored my own resume 10/10. That was wrong, so I changed how it scores.
