@@ -4,7 +4,7 @@
 
 I'm a third-year Information Technology student at NIT Jalandhar, interested in product, strategy and AI.
 
-I like building things that people end up using. My college's debate league ran its whole 2026 season on a site I made.
+My college's debate league ran its whole 2026 season on a site I made.
 
 Looking for a product, founder's office or AI internship for June and July 2027.
 
