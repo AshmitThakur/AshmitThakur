@@ -15,5 +15,3 @@ Looking for a product, founder's office or AI internship for June and July 2027.
 **[DebLiga](https://debliga.ladcnitj.workers.dev)** ran a real debate league from the player auction to the final, with 8 teams and 40 speakers. [Code](https://github.com/AshmitThakur/DebLiga-)
 
 **[MarketLens](https://market-lens-livid-rho.vercel.app)** helps a retailer choose which city to expand to next. Python does the maths and AI explains it. [Code](https://github.com/AshmitThakur/MarketLens)
-
-**[FinSight AI](https://finsight-ai-lac.vercel.app)** tracks your money from plain sentences like "spent 450 on swiggy".
